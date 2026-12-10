@@ -4,3 +4,25 @@
 @media(max-width:800px){.nav{gap:18px}.hero{min-height:620px}.hero-visual{transform:scale(.88)}.about-grid{gap:35px}.project-info{padding:30px 25px}}
 @media(max-width:640px){.section-wrap,.site-header{width:calc(100% - 36px)}.site-header{height:70px}.menu-toggle{display:flex;flex-direction:column;gap:5px;padding:8px}.menu-toggle span{width:22px;height:2px;background:#eee;border-radius:2px}.nav{display:none;position:absolute;top:69px;left:0;right:0;padding:18px;background:#100d1bf5;border:1px solid var(--line);border-radius:10px;flex-direction:column;gap:18px}.nav.open{display:flex}.nav-link{font-size:13px}.header-cta{font-size:10px;padding:9px 12px}.hero{grid-template-columns:1fr;padding-top:55px;padding-bottom:85px;min-height:auto}.hero-copy{position:relative;z-index:2}.hero h1{font-size:68px;letter-spacing:-4px}.hero-visual{height:350px;margin-top:10px;transform:none}.profile-card{height:290px;width:260px}.monogram{font-size:145px}.orbit{width:330px;height:330px}.orbit-b{width:370px;height:240px}.chip-code{left:0;top:65px}.chip-light{right:0;bottom:55px}.scroll-cue{bottom:25px}.section{padding-top:72px}.section-heading h2{font-size:37px}.about-grid{grid-template-columns:1fr;gap:28px}.about-intro p{font-size:21px}.skills-grid{grid-template-columns:1fr}.skill-card{min-height:0}.skill-card p{min-height:0}.project-card{grid-template-columns:1fr}.project-art{min-height:240px}.project-info{padding:28px 23px}.education-card{align-items:flex-start;flex-wrap:wrap;padding:20px}.edu-period{margin-left:68px;margin-top:-12px}.contact-section{padding-top:75px;padding-bottom:55px}.contact-panel{padding:32px 23px}.contact-panel:after{right:10px;top:25px;font-size:100px}.contact-links{flex-direction:column;gap:14px}.footer{padding:22px 0;flex-wrap:wrap}.footer p{order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* COMPLETED PROJECT STATUS */
+
+.project-status-complete {
+  color: #8ee0b0;
+}
+
+.project-status-complete i {
+  background: #6ed7a0;
+  box-shadow: 0 0 12px #6ed7a0;
+}
+
+.project-live-link {
+  width: max-content;
+  margin-top: 20px;
+}
+
+@media (max-width: 640px) {
+  .project-live-link {
+    width: 100%;
+  }
+}
